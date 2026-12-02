@@ -1,0 +1,1 @@
+console.log("FaroTech portfolio loaded successfully.");
